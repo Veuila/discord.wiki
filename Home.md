@@ -1,1 +1,1 @@
-Garand-Chan#1766
+Garand#1766
